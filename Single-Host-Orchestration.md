@@ -18,11 +18,14 @@ This docker container is comprised of four Frequent Subnetwork Minining Algorith
 # Project structure
 
 ```
-├── LICENSE
-├── READ-ME-BEFORE-BUILDING.md
 ├── README.md
+├── TSV_to_LG
+│   ├── ETL-Cytoscape.jar
+│   ├── brachypodium-correlation-cutoff-0.98-parsed.tsv
+│   ├── otu_table_ITS_Soil_Fungi-cleaned-sorenson-0.760000.tsv
+│   └── src
 ├── base
-│   ├── Dockerfile                                    
+│   ├── Dockerfile
 │   └── mpich-test
 │       ├── mpi_hello_world.c
 │       └── test.sh
@@ -39,18 +42,21 @@ This docker container is comprised of four Frequent Subnetwork Minining Algorith
 │   │   │   ├── make
 │   │   │   ├── scripts
 │   │   │   ├── src
+│   │   │   │   ├── Makefile
+│   │   │   │   ├── distributed
+│   │   │   │   ├── globals
+│   │   │   │   ├── parallel
+│   │   │   │   └── sequential
 │   │   │   └── testdata
-│   │   ├── Extract-Transform-Load-Cytoscape
-│   │   │   └── ETL-Cytoscape.jar
 │   │   ├── Grami
 │   │   │   ├── GRAMI_UNDIRECTED_SUBGRAPHS.jar
-│   │   │   ├── Grami.sh
-|   |   |   |-- README.md
+│   │   │   ├── Grami-Use-Test-Case.sh
+│   │   │   ├── README.md
 │   │   │   ├── brachypodium-correlation-cutoff-0.98-parsed.lg
 │   │   │   └── otu_table_ITS_Soil_Fungi-cleaned-sorenson-0.760000.lg
 │   │   ├── Gspan
-│   │   │   ├── Gspan.sh
-|   |   |   |-- README.md
+│   │   │   ├── Gspan-Use-Test-Case.sh
+│   │   │   ├── README.md
 │   │   │   ├── brachypodium-correlation-cutoff-0.98-parsed.lg
 │   │   │   ├── otu_table_ITS_Soil_Fungi-cleaned-sorenson-0.760000.lg
 │   │   │   └── parsemis.jar
@@ -60,9 +66,6 @@ This docker container is comprised of four Frequent Subnetwork Minining Algorith
 │   │   │   ├── README.md
 │   │   │   ├── compile.sh
 │   │   │   └── src
-│   │   ├── first.cpp
-│   │   ├── mpi_hello_world.c
-│   │   └── second.cpp
 │   ├── ssh
 │   │   ├── id_rsa
 │   │   └── id_rsa.pub
