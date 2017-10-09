@@ -73,7 +73,7 @@ This docker container is comprised of four Frequent Subnetwork Minining Algorith
     └── welcome.txt
 ```
 
-
+# Build Instructions
 0. Open a shell terminal where Docker Engine and Docker Compose are available (bash, zsh, etc. but **NOT** Windows's CMD or Powershell because the runner script has not been ported to those environment).
 
 1. Clone this repository (or download zip file) 
@@ -92,7 +92,6 @@ This docker container is comprised of four Frequent Subnetwork Minining Algorith
     $ docker build -t alpine-linux-3-4-on-build onbuild/
     $ docker build -t cluster cluster/
     ```
-
 
 4. Use `cluster.sh` script to automate the Docker commands. The actual CLI commands that run will also be shown. List of possible arguments for this script is explained in another section below. For now, just simply spin up the cluster by the following command: 
     ```
