@@ -44,11 +44,13 @@ This docker container is comprised of four Frequent Subnetwork Minining Algorith
 │   │   │   └── ETL-Cytoscape.jar
 │   │   ├── Grami
 │   │   │   ├── GRAMI_UNDIRECTED_SUBGRAPHS.jar
-│   │   │   ├── Grami-Use-Test-Case.sh
+│   │   │   ├── Grami.sh
+|   |   |   |-- README.md
 │   │   │   ├── brachypodium-correlation-cutoff-0.98-parsed.lg
 │   │   │   └── otu_table_ITS_Soil_Fungi-cleaned-sorenson-0.760000.lg
 │   │   ├── Gspan
-│   │   │   ├── Gspan-Use-Test-Case.sh
+│   │   │   ├── Gspan.sh
+|   |   |   |-- README.md
 │   │   │   ├── brachypodium-correlation-cutoff-0.98-parsed.lg
 │   │   │   ├── otu_table_ITS_Soil_Fungi-cleaned-sorenson-0.760000.lg
 │   │   │   └── parsemis.jar
