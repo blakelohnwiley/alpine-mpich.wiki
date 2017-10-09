@@ -109,16 +109,16 @@ This docker container is comprised of four Frequent Subnetwork Minining Algorith
     ```
     - Go to '/cluster/Gspan' directory
         - $ cd /cluster/Gspan
-    - Execute Gspan-Use-Test-Case.sh shell script
-        - $ ./Gspan-Use-Test-Case.sh brachypodium-correlation-cutoff-0.98-parsed.lg output.txt 1 3 3
+    - Execute Gspan.sh shell script, mines brachypodium dataset for subetworks with frequncy of one with 3 nodes and 3 edges. 
+        - $ ./Gspan.sh brachypodium-correlation-cutoff-0.98-parsed.lg 1 3 3
     ```
 
 7. While in the master node to run GraMi:
     ```
     - Go to '/cluster/Grami' directory
         - $ cd /cluster/Grami
-    - Execute Grami-Use-Test-Case.sh shell script
-        - $ ./Grami-Use-Test-Case.sh brachypodium-correlation-cutoff-0.98-parsed.lg output.txt 1 3 3
+    - Execute Grami.sh shell script, mines brachypodium dataset for subetworks with frequncy of one with 3 nodes and 3 edges. 
+        - $ ./Grami.sh brachypodium-correlation-cutoff-0.98-parsed.lg 1 3 3
     ```
 
 7. While in the master node to run ScaleMine:
