@@ -125,7 +125,7 @@ This docker container is comprised of four Frequent Subnetwork Minining Algorith
     - Go to '/cluster/ScaleMine' directory
         - $ cd /cluster/ScaleMine
     - Execute the following command to run ScaleMine
-        - $ mpiexec -n 3 ./pfsm -file ./Datasets/otu_table_ITS_Soil_Fungi-cleaned-sorenson-0.760000.lg -freq 28000 -threads 4
+        - $ mpirun -n 3 ./pfsm -file ./Datasets/otu_table_ITS_Soil_Fungi-cleaned-sorenson-0.760000.lg -freq 28000 -threads 4
     ```
 
 8. While in the master node to run ParGraph:
@@ -133,11 +133,11 @@ This docker container is comprised of four Frequent Subnetwork Minining Algorith
     - Go to '/cluster/DistGraph' directory
         - $ cd /cluster/DistGraph
     - Execute the following command to run pargraph_mpi_dyn
-        - $ mpiexec -n 4 ./src/parallel/pargraph_mpi_dyn -txt ../../testdata/otu_table_ITS_Soil_Fungi-cleaned-sorenson-0.760000.lg 1
+        - $ mpirun -n 4 ./src/parallel/pargraph_mpi_dyn -txt ../../testdata/otu_table_ITS_Soil_Fungi-cleaned-sorenson-0.760000.lg 1
     - Execute the following command to run pargraph_mpi_split_all
-        - $ mpiexec -n 4 ./src/parallel/pargraph_mpi_split_all -txt ../../testdata/otu_table_ITS_Soil_Fungi-cleaned-sorenson-0.760000.lg 1
+        - $ mpirun -n 4 ./src/parallel/pargraph_mpi_split_all -txt ../../testdata/otu_table_ITS_Soil_Fungi-cleaned-sorenson-0.760000.lg 1
     - Execute the following command to run pargraph_hybrid
-        - $ mpiexec -n 4 ./src/parallel/pargraph_hybrid -txt ../../testdata/otu_table_ITS_Soil_Fungi-cleaned-sorenson-0.760000.lg 1
+        - $ mpirun -n 4 ./src/parallel/pargraph_hybrid -txt ../../testdata/otu_table_ITS_Soil_Fungi-cleaned-sorenson-0.760000.lg 1
     ```
 
 
