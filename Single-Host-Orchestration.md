@@ -150,10 +150,10 @@ This docker container is comprised of four Frequent Subnetwork Minining Algorith
 
 ## project directory
 This contains all the source code for the four algorithms:
-- gSpan
-- GraMi
-- ScaleMine
-- DistGraph
+- gSpan (https://github.com/blakelohnwiley/alpine-mpich/tree/master/cluster/project/Gspan)
+- GraMi (https://github.com/blakelohnwiley/alpine-mpich/tree/master/cluster/project/Grami)
+- ScaleMine (https://github.com/blakelohnwiley/alpine-mpich/tree/master/cluster/project/ScaleMine)
+- DistGraph (https://github.com/blakelohnwiley/alpine-mpich/tree/master/cluster/project/DistGraph)
 
 ## Dockerfile
 Build the Docker image by specifying how to install additional packages and compile the programs. 
